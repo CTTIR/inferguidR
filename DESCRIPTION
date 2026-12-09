@@ -4,7 +4,7 @@ Title: Guided Inference, Power Analysis and Diagnostic Accuracy
 Version: 0.1.0
 Authors@R:
     person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
-      comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"))
+      comment = c(affiliation = "Ulm University"))
 Description: Plans and explains statistical analyses. Provides a registry of
     power-analysis procedures modelled on the test inventory of the 'G*Power'
     3.1 program, immutable analysis specifications that are validated against
