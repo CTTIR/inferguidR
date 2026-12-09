@@ -2,8 +2,12 @@ Package: inferguidR
 Type: Package
 Title: Guided Inference, Power Analysis and Diagnostic Accuracy
 Version: 0.1.0
-Authors@R:
-    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"))
+Authors@R: c(
+    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph")),
+    person("Anika", "Kästner", role = "aut"),
+    person("Sabrina", "Asaad", role = "aut"),
+    person("Julian-Dario", "Rembe", role = "aut")
+  )
 Description: Plans and explains statistical analyses. Provides a registry of
     power-analysis procedures modelled on the test inventory of the 'G*Power'
     3.1 program, immutable analysis specifications that are validated against

@@ -6,6 +6,12 @@ authors:
 - family-names: 'Heller'
   given-names: 'R.'
   affiliation: Ulm University
+- family-names: Kästner
+  given-names: Anika
+- family-names: Asaad
+  given-names: Sabrina
+- family-names: Rembe
+  given-names: Julian-Dario
 version: 0.1.0
 doi: 10.5281/zenodo.24426382
 repository-code: https://github.com/CTTIR/inferguidR
