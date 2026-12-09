@@ -5,7 +5,7 @@ title: 'inferguidR: Guided Inference, Power Analysis and Diagnostic Accuracy'
 authors:
 - family-names: 'Heller'
   given-names: 'R.'
-  affiliation: Ulm University
+  affiliation: "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"
 version: 0.1.0
 doi: 10.5281/zenodo.24426382
 repository-code: https://github.com/CTTIR/inferguidR
