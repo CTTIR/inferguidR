@@ -1,5 +1,7 @@
 # inferguidR 0.1.0
 
+* Clarify the classification-update compatibility help and its provider
+  argument descriptions for R-devel.
 * Figures: `plot_power()` prints attained alpha, beta, the decision-table
   probabilities and the common null probability of the Boschloo lattice
   without leading padding, and stacks the hypothesis and error-band legends
