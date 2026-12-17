@@ -3,7 +3,10 @@
 \alias{update.classification_spec}
 \title{Update a classification specification}
 
-\arguments{
+\details{
+Call \code{stats::update(object, ...)}. The method supplied by
+\pkg{infercalcR} accepts the following arguments:
+\describe{
 \item{object}{A \code{classification_spec}.}
 
 \item{...}{Not used.}
@@ -20,6 +23,7 @@ manual cutoff (which keeps the declared selection data).}
 \item{evaluation_split}{New evaluation split for all models.}
 
 \item{uncertainty}{New settings from \code{\link[=classification_uncertainty]{classification_uncertainty()}}.}
+}
 }
 \value{
 A new \code{classification_spec}.
