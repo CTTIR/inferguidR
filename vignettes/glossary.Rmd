@@ -37,9 +37,9 @@ knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
 library(inferguidR)
 ```
 
-The same numerical result must have the same meaning in either interface
-language. These definitions explain distinctions used by the planner,
-classifier and advisor. Method-specific assumptions still apply.
+The interpretation of a given numerical result must be independent of the
+interface language. These definitions explain distinctions used by the
+planner, classifier and advisor. Method-specific assumptions still apply.
 
 Dasselbe numerische Ergebnis muss in beiden Oberflächensprachen dieselbe
 Bedeutung haben. Die Definitionen erläutern Begriffe aus Studienplanung,
