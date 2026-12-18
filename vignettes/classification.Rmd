@@ -37,10 +37,10 @@ knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
 library(inferguidR)
 ```
 
-This tutorial evaluates one operating point from synthetic counts and then
-from scored observations. It runs offline and does not train a model. Define
-the positive class, score direction, comparator and evaluation sample before
-interpreting performance.
+A single operating point is evaluated first from synthetic counts and
+subsequently from scored observations. The analysis is performed offline
+without training a model. Define the positive class, score direction,
+comparator and evaluation sample before interpreting performance.
 
 ## Start with the four counts
 
@@ -116,10 +116,11 @@ the previous evaluation stale until it is recalculated.
 ## Missingness and uncertainty
 
 The default missing-data policy is `error`. Choosing `missing = "exclude"`
-changes the evaluated sample and must be reported. Repeated observations from
-the same unit need an explicit cluster definition; treating them as independent
-can give misleading uncertainty estimates. Consult `?classification_uncertainty`
-for supported interval and resampling settings.
+changes the evaluated sample and must be reported. For repeated observations
+on the same unit, the cluster must be defined explicitly. Treating these
+observations as independent can yield misleading estimates of uncertainty.
+Consult `?classification_uncertainty` for supported interval and resampling
+settings.
 
 ```{r result-details}
 evaluated$status

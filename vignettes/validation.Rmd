@@ -37,9 +37,10 @@ knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
 library(inferguidR)
 ```
 
-An implemented engine can have unresolved branches. A successful calculation
-does not establish agreement with every external reference or suitability for
-a particular study. Always retain the specification, result and package revision.
+Individual branches of an implemented calculation engine may remain
+unresolved. A successful calculation does not establish agreement with every
+external reference or suitability for a particular study. Always retain the
+specification, result and package revision.
 
 ## Inspect the method before using a result
 
@@ -48,10 +49,11 @@ validation_status("t_means_two_independent")
 ```
 
 `independently_checked` records the existence of independent numerical checks.
-It does not mean every option combination is certified. `reference_pending`
-means complete G*Power comparison is not certified; captured cases may already
-exist. The Boschloo extension is outside the G*Power inventory and therefore
-has G*Power reference status `not_applicable`.
+Certification of every combination of options cannot be inferred from this
+result. `reference_pending` means complete G*Power comparison is not
+certified; captured cases may already exist. The Boschloo extension is outside
+the G*Power inventory and therefore has G*Power reference status
+`not_applicable`.
 
 ```{r extension}
 validation_status("boschloo_proportions_two_independent")

@@ -37,9 +37,10 @@ knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
 library(inferguidR)
 ```
 
-This tutorial moves from an explicit question to a saved power specification.
-It runs offline with the installed package. All design values are hypothetical;
-a subject-matter justification of the effect and sampling design remains necessary.
+The steps from an explicitly formulated question to a saved power
+specification are illustrated below. It runs offline with the installed
+package. All design values are hypothetical; a subject-matter justification of
+the effect and sampling design remains necessary.
 
 ## Describe the question
 
@@ -115,8 +116,8 @@ plot_design_sweep(sweep)
 
 ## Check an invalid request
 
-Constructor errors and numerical outcomes are distinct. Here the error is
-expected because a probability is outside its domain.
+Constructor errors and numerical outcomes are distinct. The error is expected
+in this example because the specified probability lies outside its domain.
 
 ```{r invalid-input}
 problem <- tryCatch(
@@ -143,9 +144,10 @@ replayed <- solve_design(restored)
 stopifnot(identical(result$solved, replayed$solved))
 ```
 
-Save the result as well as its specification when archiving an analysis. Record
-the package revision and execution environment: a matching content hash proves
-identity of that content, not scientific validation across software versions.
+Save the result as well as its specification when archiving an analysis.
+Record the package revision and the execution environment. A matching hash
+establishes the identity of the content but does not establish scientific
+validity across software versions.
 
 ## Continue
 
