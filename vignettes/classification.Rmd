@@ -1,6 +1,6 @@
 ---
 title: "Classification metrics and explicit operating points"
-author: "Raban Heller"
+author: "Raban Heller ([ORCID 0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))"
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Classification metrics and explicit operating points}
@@ -31,6 +31,8 @@ resource_files:
   <img class="cttir-vignette-logo-dark" src="figures/logo-dark.svg" alt="inferguidR logo" width="120" height="139" />
 </div>
 <!-- cttir-vignette-logo: end -->
+
+The Zenodo DOI `10.5281/zenodo.24426382` is reserved for `inferguidR` and will resolve after publication.
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
